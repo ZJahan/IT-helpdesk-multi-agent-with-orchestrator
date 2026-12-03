@@ -79,9 +79,4 @@ conn.close()
 
 This is an intentionally small, transparent **agentic-workflow demonstration**. The agents are independent Python components with distinct responsibilities; the orchestrator coordinates their execution and data hand-offs. The starter version uses deterministic rules and a local knowledge base rather than a generative language model. This makes it reproducible and easy to understand on a CPU-only laptop. It demonstrates multi-agent orchestration, but it does not claim autonomous LLM reasoning.
 
-## Suggested extensions
 
-- Add a conditional retry when the quality agent rejects a recommendation.
-- Add a human approval step before closing a ticket.
-- Replace keyword matching with a small local language model later, if desired.
-- Add a Streamlit interface after the command-line version works.
